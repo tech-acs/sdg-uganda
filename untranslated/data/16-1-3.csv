@@ -1,0 +1,11 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2016,A,0,Multiple Indicator Cluster Surveys,VC_VOV_PHY_ASLT,800,None,PT,2025-03-26T00:00:00,2024,Source: Justice Needs and Satisfaction in Uganda Survey 2024,5.0
+2024,A,0,Multiple Indicator Cluster Surveys,VC_VOV_PHY_ASLT,800,None,PT,2025-03-26T00:00:00,2024,Source: Justice Needs and Satisfaction in Uganda Survey 2024,5.44
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_PHYL,800,F,PT,2025-03-26T00:00:00,2016,,22.0
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_PHYL,800,M,PT,2025-03-26T00:00:00,2016,,20.0
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_PSYCHL,800,F,PT,2025-03-26T00:00:00,2016,,29.3
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_PSYCHL,800,M,PT,2025-03-26T00:00:00,2016,,25.2
+2016,A,0,Multiple Indicator Cluster Surveys,VC_VOV_ROBB,800,None,PT,2025-03-26T00:00:00,2024,Source: Justice Needs and Satisfaction in Uganda Survey 2024,2.1
+2024,A,0,Multiple Indicator Cluster Surveys,VC_VOV_ROBB,800,None,PT,2025-03-26T00:00:00,2024,Source: Justice Needs and Satisfaction in Uganda Survey 2024,1.8
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_SEXL,800,F,PT,2025-03-26T00:00:00,2016,,12.7
+2016,A,0,National Criminal Justice Data as Collected through the United Nations Surveys on Crime Trends and the Operations of Criminal Justice Systems (UN-CTS),VC_VOV_SEXL,800,M,PT,2025-03-26T00:00:00,2016,,4.0

@@ -1,0 +1,81 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2005,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00304
+2006,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0042
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00627
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.01571
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.01908
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.04322
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.10647
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.11183
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.11744
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.15166
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.21508
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.23741
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.07528
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.07782
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.08388
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.08508
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0913
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2021,,0.01717
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2021,,0.0389
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2021,,0.09583
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2021,,0.10065
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2021,,0.13709
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2021,,0.05029
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00153
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00346
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00852
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00895
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.012
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02095
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.06801
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.02985
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00038
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00086
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00213
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00224
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00257
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01711
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01257
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01708
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,800,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.06145
+2005,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,850.0
+2006,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,1210.0
+2007,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,1860.0
+2008,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,4798.0
+2009,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,6000.0
+2010,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,14000.0
+2011,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,35514.0
+2012,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,38400.0
+2013,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,41500.0
+2014,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,55198.0
+2015,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,80724.0
+2016,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,92115.0
+2019,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,32370.0
+2020,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,34596.0
+2021,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,38512.0
+2022,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,40256.0
+2023,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,None,NUMBER,2025-03-24T00:00:00,2023,The industry has grown towards the adoption of fiber to the home packages as we have had more players coming into the market.,44422.0
+2009,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2021,This is an estimate as of december 2021.,5400.0
+2010,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2021,This is an estimate as of december 2021.,12600.0
+2011,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2021,This is an estimate as of december 2021.,31963.0
+2012,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2021,This is an estimate as of december 2021.,34560.0
+2014,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2021,This is an estimate as of december 2021.,49896.0
+2021,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2021,This is an estimate as of december 2021.,23089.0
+2009,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Majority of the fixed internet offers on the market are above 10Mbits,480.0
+2010,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Majority of the fixed internet offers on the market are above 10Mbits,1120.0
+2011,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Majority of the fixed internet offers on the market are above 10Mbits,2841.0
+2012,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Majority of the fixed internet offers on the market are above 10Mbits,3072.0
+2014,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Majority of the fixed internet offers on the market are above 10Mbits,4366.0
+2021,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Majority of the fixed internet offers on the market are above 10Mbits,9620.0
+2022,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Majority of the fixed internet offers on the market are above 10Mbits,32176.0
+2023,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Majority of the fixed internet offers on the market are above 10Mbits,14522.0
+2009,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,High demand for reliable and fast fixed internet to support IOTs and Digital transformations.,120.0
+2010,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,High demand for reliable and fast fixed internet to support IOTs and Digital transformations.,280.0
+2011,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,High demand for reliable and fast fixed internet to support IOTs and Digital transformations.,710.0
+2012,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,High demand for reliable and fast fixed internet to support IOTs and Digital transformations.,768.0
+2014,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,High demand for reliable and fast fixed internet to support IOTs and Digital transformations.,936.0
+2017,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,High demand for reliable and fast fixed internet to support IOTs and Digital transformations.,6876.0
+2021,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,High demand for reliable and fast fixed internet to support IOTs and Digital transformations.,5772.0
+2022,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,High demand for reliable and fast fixed internet to support IOTs and Digital transformations.,8080.0
+2023,A,0,Uganda Communications Commission,IT_NET_BBNDN,800,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,High demand for reliable and fast fixed internet to support IOTs and Digital transformations.,29900.0

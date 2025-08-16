@@ -1,0 +1,14 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2003,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,6.1
+2009,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,4.95
+2010,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,3.08
+2011,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,2.27
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,4.97
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,4.39
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,2.54
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,4.1
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,3.81
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,4.29
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF_19ICLS,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,6.29
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF_19ICLS,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,6.04
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,SL_TLF_MANF_19ICLS,800,ISIC4_C,PT,2025-02-27T00:00:00,2021,8.31

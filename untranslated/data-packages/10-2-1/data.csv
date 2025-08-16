@@ -1,0 +1,11 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1989,A,0,Based on data from UNHS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,800,B50,PT,2025-08-11T00:00:00,2019,20.0
+1992,A,0,Based on data from UNHS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,800,B50,PT,2025-08-11T00:00:00,2019,13.9
+1996,A,0,Based on data from UNHS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,800,B50,PT,2025-08-11T00:00:00,2019,11.2
+1999,A,0,Based on data from UNHS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,800,B50,PT,2025-08-11T00:00:00,2019,14.1
+2002,A,0,Based on data from UNHS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,800,B50,PT,2025-08-11T00:00:00,2019,12.9
+2005,A,0,Based on data from UNHS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,800,B50,PT,2025-08-11T00:00:00,2019,12.9
+2009,A,0,Based on data from UNHS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,800,B50,PT,2025-08-11T00:00:00,2019,12.7
+2012,A,0,Based on data from UNHS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,800,B50,PT,2025-08-11T00:00:00,2019,12.2
+2016,A,0,Based on data from UNHS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,800,B50,PT,2025-08-11T00:00:00,2019,13.1
+2019,A,0,Based on data from UNHS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,800,B50,PT,2025-08-11T00:00:00,2019,13.4

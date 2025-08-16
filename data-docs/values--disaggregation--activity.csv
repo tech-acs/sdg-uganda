@@ -1,0 +1,14 @@
+Value,Disaggregation combinations using this value,Number of indicators
+HH,1,1
+ISIC3_D,1,1
+ISIC4_A,6,1
+ISIC4_A01_A0210_A0322,2,2
+ISIC4_BTFXE,2,2
+ISIC4_BTU,6,1
+ISIC4_C,7,4
+ISIC4_C10T32X19,1,1
+ISIC4_E,1,1
+ISIC4_GTS_HH,1,1
+ISIC4_GTT,2,2
+ISIC4_K,1,1
+None,17,6

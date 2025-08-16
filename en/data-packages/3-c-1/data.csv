@@ -1,0 +1,49 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,OCCUPATION,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2004,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_221,PER_10000_POP,2025-05-01T00:00:00,2022,0.81
+2005,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_221,PER_10000_POP,2025-05-01T00:00:00,2022,1.2
+2012,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_221,PER_10000_POP,2025-05-01T00:00:00,2022,0.98
+2015,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_221,PER_10000_POP,2025-05-01T00:00:00,2022,0.97
+2017,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_221,PER_10000_POP,2025-05-01T00:00:00,2022,1.72
+2020,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_221,PER_10000_POP,2025-05-01T00:00:00,2022,1.58
+2022,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_221,PER_10000_POP,2025-05-01T00:00:00,2022,1.91
+2004,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,6.99
+2005,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,13.46
+2012,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,11.89
+2013,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,13.34
+2014,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,12.47
+2015,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,15.85
+2016,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,16.76
+2017,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,15.05
+2018,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,12.73
+2020,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,16.84
+2022,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_222_322,PER_10000_POP,2025-05-01T00:00:00,2022,22.65
+2004,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2261,PER_10000_POP,2025-05-01T00:00:00,2022,0.04
+2005,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2261,PER_10000_POP,2025-05-01T00:00:00,2022,0.04
+2015,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2261,PER_10000_POP,2025-05-01T00:00:00,2022,0.07
+2018,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2261,PER_10000_POP,2025-05-01T00:00:00,2022,0.01
+2019,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2261,PER_10000_POP,2025-05-01T00:00:00,2022,0.07
+2020,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2261,PER_10000_POP,2025-05-01T00:00:00,2022,0.06
+2022,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2261,PER_10000_POP,2025-05-01T00:00:00,2022,0.11
+2004,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2262,PER_10000_POP,2025-05-01T00:00:00,2022,0.08
+2005,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2262,PER_10000_POP,2025-05-01T00:00:00,2022,0.06
+2012,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2262,PER_10000_POP,2025-05-01T00:00:00,2022,0.16
+2015,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2262,PER_10000_POP,2025-05-01T00:00:00,2022,0.01
+2018,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2262,PER_10000_POP,2025-05-01T00:00:00,2022,0.08
+2020,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2262,PER_10000_POP,2025-05-01T00:00:00,2022,0.39
+2022,A,0,"National health Workforce Accounts database, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_DEN,800,None,ISCO08_2262,PER_10000_POP,2025-05-01T00:00:00,2022,0.36
+2022,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,F,ISCO08_221,PT,2025-01-17T00:00:00,2022,28.5
+2013,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,F,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,82.7
+2014,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,F,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,81.4
+2015,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,F,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,80.1
+2016,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,F,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,80.1
+2017,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,F,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,79.6
+2018,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,F,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,79.3
+2022,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,F,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,67.4
+2022,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,M,ISCO08_221,PT,2025-01-17T00:00:00,2022,71.5
+2013,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,M,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,17.3
+2014,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,M,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,18.6
+2015,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,M,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,19.9
+2016,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,M,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,19.9
+2017,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,M,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,20.4
+2018,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,M,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,20.7
+2022,A,0,"National health Workforce Accounts, WHO.  Available at https://apps.who.int/nhwaportal.",SH_MED_HWRKDIS,800,M,ISCO08_2221_3221,PT,2025-01-17T00:00:00,2022,32.6

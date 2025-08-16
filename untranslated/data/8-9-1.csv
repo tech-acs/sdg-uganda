@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2016,A,0,"Uganda Tourism Satellite Account Report (UTSA), Source: National Accounts (UBOS)",ST_GDP_ZS,800,PT,2025-03-12T00:00:00,2022,3.7
+2019,A,0,"Uganda Tourism Satellite Account Report (UTSA), Source: National Accounts (UBOS)",ST_GDP_ZS,800,PT,2025-03-12T00:00:00,2022,3.64006
+2022,A,0,"Uganda Tourism Satellite Account Report (UTSA), Source: National Accounts (UBOS)",ST_GDP_ZS,800,PT,2025-03-12T00:00:00,2022,2.52887

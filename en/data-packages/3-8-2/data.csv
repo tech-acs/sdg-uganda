@@ -1,0 +1,15 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1996,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN10,800,PT,2024-12-03T00:00:00,2016,14.62
+1999,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN10,800,PT,2024-12-03T00:00:00,2016,9.43
+2002,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN10,800,PT,2024-12-03T00:00:00,2016,9.57
+2005,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN10,800,PT,2024-12-03T00:00:00,2016,20.3
+2009,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN10,800,PT,2024-12-03T00:00:00,2016,16.77
+2012,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN10,800,PT,2024-12-03T00:00:00,2016,15.74
+2016,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN10,800,PT,2024-12-03T00:00:00,2016,15.27
+1996,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN25,800,PT,2024-12-03T00:00:00,2016,2.44
+1999,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN25,800,PT,2024-12-03T00:00:00,2016,0.77
+2002,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN25,800,PT,2024-12-03T00:00:00,2016,0.74
+2005,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN25,800,PT,2024-12-03T00:00:00,2016,2.2
+2009,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN25,800,PT,2024-12-03T00:00:00,2016,1.42
+2012,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN25,800,PT,2024-12-03T00:00:00,2016,3.59
+2016,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Uganda National Household Survey 2016,SH_XPD_EARN25,800,PT,2024-12-03T00:00:00,2016,3.77

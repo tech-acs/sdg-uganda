@@ -1,0 +1,38 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,ILO estimates based on national sources,SI_COV_BENFTS,800,None,None,None,PT,2025-03-15T00:00:00,2022,2.92
+2019,A,0,ILO estimates based on national sources,SI_COV_BENFTS,800,None,None,None,PT,2025-03-15T00:00:00,2022,2.84
+2022,A,0,ILO estimates based on national sources,SI_COV_BENFTS,800,None,None,None,PT,2025-03-15T00:00:00,2022,3.07
+2019,A,0,ILO estimates based on national sources,SI_COV_MATNL,800,F,Y15T49,None,PT,2025-03-15T00:00:00,2021,5.3
+2021,A,0,ILO estimates based on national sources,SI_COV_MATNL,800,F,Y15T49,None,PT,2025-03-15T00:00:00,2021,7.26
+2000,A,0,ILO estimates based on national sources,SI_COV_PENSN,800,None,Y_GE65,None,PT,2025-03-15T00:00:00,2022,1.0
+2012,A,0,ILO estimates based on national sources,SI_COV_PENSN,800,None,Y_GE65,None,PT,2025-03-15T00:00:00,2022,6.6
+2016,A,0,ILO estimates based on national sources,SI_COV_PENSN,800,None,Y_GE65,None,PT,2025-03-15T00:00:00,2022,6.6
+2017,A,0,ILO estimates based on national sources,SI_COV_PENSN,800,None,Y_GE65,None,PT,2025-03-15T00:00:00,2022,7.8
+2019,A,0,ILO estimates based on national sources,SI_COV_PENSN,800,None,Y_GE65,None,PT,2025-03-15T00:00:00,2022,11.24
+2022,A,0,ILO estimates based on national sources,SI_COV_PENSN,800,None,Y_GE65,None,PT,2025-03-15T00:00:00,2022,18.32
+2005,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,800,None,None,None,PT,2025-04-29T00:00:00,2016,9.84115656062756
+2009,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,800,None,None,None,PT,2025-04-29T00:00:00,2016,6.46920982732836
+2012,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,800,None,None,None,PT,2025-04-29T00:00:00,2016,60.472307628686
+2016,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,800,None,None,None,PT,2025-04-29T00:00:00,2016,0.664244324210221
+2005,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,800,None,None,Q1,PT,2025-04-29T00:00:00,2016,13.0360788441012
+2009,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,800,None,None,Q1,PT,2025-04-29T00:00:00,2016,5.10232647837888
+2012,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,800,None,None,Q1,PT,2025-04-29T00:00:00,2016,75.68675157312
+2016,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCAST,800,None,None,Q1,PT,2025-04-29T00:00:00,2016,0.46280944829493
+2016,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCINS,800,None,None,None,PT,2025-04-29T00:00:00,2016,0.653055770311352
+2016,A,0,"ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, The World Bank. Data are based on national representative household surveys. (datatopics.worldbank.org/aspire/)",SI_COV_SOCINS,800,None,None,Q1,PT,2025-04-29T00:00:00,2016,0.0274347258713482
+2015,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,None,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2015,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,F,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2015,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2019,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2020,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2022,A,0,ILO estimates based on national sources,SI_COV_UEMP,800,M,Y_GE15,None,PT,2025-03-15T00:00:00,2022,0.0
+2015,A,0,ILO estimates based on national sources,SI_COV_VULN,800,None,None,None,PT,2025-03-15T00:00:00,2022,0.6
+2019,A,0,ILO estimates based on national sources,SI_COV_VULN,800,None,None,None,PT,2025-03-15T00:00:00,2022,1.24
+2022,A,0,ILO estimates based on national sources,SI_COV_VULN,800,None,None,None,PT,2025-03-15T00:00:00,2022,0.86
+2019,A,0,ILO estimates based on national sources,SI_COV_WKINJRY,800,None,Y_GE15,None,PT,2025-03-15T00:00:00,2019,16.0

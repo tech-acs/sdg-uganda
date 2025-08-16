@@ -1,0 +1,4 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2010,A,0,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_POP_SCIERD,800,PER_1000000_POP,2025-03-05T00:00:00,2023,Break in series with previous year for which data are available;Provisional data,39.56548
+2014,A,0,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_POP_SCIERD,800,PER_1000000_POP,2025-03-05T00:00:00,2023,Break in series with previous year for which data are available;Provisional data,28.67676
+2023,A,0,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_POP_SCIERD,800,PER_1000000_POP,2025-03-05T00:00:00,2023,Break in series with previous year for which data are available;Provisional data,12.44448

@@ -1,0 +1,18 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2003,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,33.33
+2009,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,20.22
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,22.82
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,25.3
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,29.92
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,35.14
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,28.84
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,35.05
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL_19ICLS,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,35.14
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL_19ICLS,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,28.84
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTL_19ICLS,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,35.05
+2012,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTN,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,31.47
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTN,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,24.78
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTN,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,27.5
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTN,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,30.55
+2021,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTN,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,27.67
+2021,U,0,Repository: ILO-STATISTICS - Micro data processing,LFS - National Labour Force Survey,IC_GEN_MGTN_19ICLS,800,F,Y_GE15,PT,2025-03-15T00:00:00,2021,27.67
